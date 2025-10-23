@@ -1,0 +1,2060 @@
+[
+    {
+        "id": "f1e85de4034d3f9c",
+        "type": "tab",
+        "label": "Heart Rate Dashboard",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "2e51e39ff5d6c740",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "mqtt_broker_tbxshop",
+        "type": "mqtt-broker",
+        "name": "tbxshop MQTT",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "NodeRED_Client",
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": ""
+    },
+    {
+        "id": "mqtt_broker_tb",
+        "type": "mqtt-broker",
+        "name": "TB Broker",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "",
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true
+    },
+    {
+        "id": "afa40b5d8953a4de",
+        "type": "mqtt-broker",
+        "name": "alarm/set",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "83a121d5030b96a8",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "5d8a435a9c1d682a",
+        "type": "mqtt-broker",
+        "name": "TBX MQTT",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "NodeRED_alarm",
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true
+    },
+    {
+        "id": "8cc0238aaa195783",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "mqttBroker",
+        "type": "mqtt-broker",
+        "name": "MyBroker",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "NodeRED",
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "closeTopic": "",
+        "closePayload": "",
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": ""
+    },
+    {
+        "id": "mqtt_broker",
+        "type": "mqtt-broker",
+        "name": "MQTT TBXShop",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "4cb1d203b554db6f",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "d57b46bbba98e285",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "13b41324527a7321",
+        "type": "sqlitedb",
+        "db": "/home/pi/nodered_data/heartdata.db",
+        "mode": "RWC"
+    },
+    {
+        "id": "1370ebaa936d8a61",
+        "type": "sqlitedb",
+        "db": "heart_rate.db",
+        "mode": "RWC"
+    },
+    {
+        "id": "1eddf2351672c8a2",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "bbfed412282a59e9",
+        "type": "ui_tab",
+        "name": "Wea band",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "446710f1cbf6b86f",
+        "type": "ui_group",
+        "name": "HEART RATE",
+        "tab": "bbfed412282a59e9",
+        "order": 1,
+        "disp": true,
+        "width": 16,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "5bcc9249995def0a",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "c2322442edd7c3b3",
+        "type": "mqtt-broker",
+        "name": "heart_rate",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "mqtt_broker1",
+        "type": "mqtt-broker",
+        "name": "TBX MQTT",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "compatmode": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "ui_tab1",
+        "type": "ui_tab",
+        "name": "ESP32 Dashboard",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "ui_group1",
+        "type": "ui_group",
+        "name": "Heart Monitor",
+        "tab": "ui_tab1",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "d03ea30eedaa9e4b",
+        "type": "mqtt-broker",
+        "name": "TBX Broker",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "node-red-client",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "7fa8ec97310c192d",
+        "type": "ui_tab",
+        "name": "ESP32 Dashboard",
+        "icon": "activity",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "6a1221d890d16255",
+        "type": "ui_tab",
+        "name": "ESP32 Dashboard",
+        "icon": "activity",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "dashboard_tab",
+        "type": "ui_tab",
+        "name": "ESP32 Dashboard",
+        "icon": "activity",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "mqtt_broker_hr",
+        "type": "mqtt-broker",
+        "name": "TBX Broker",
+        "broker": "mqtt.tbxshop.com",
+        "port": "1884",
+        "clientid": "node-red-client",
+        "usetls": false,
+        "compatmode": true,
+        "keepalive": "60",
+        "cleansession": true
+    },
+    {
+        "id": "dashboard_tab_hr",
+        "type": "ui_tab",
+        "name": "ESP32 Pro Dashboard",
+        "icon": "activity",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "dashboard_group_hr",
+        "type": "ui_group",
+        "name": "Heart Rate",
+        "tab": "dashboard_tab_hr",
+        "order": 1,
+        "width": "6"
+    },
+    {
+        "id": "dashboard_group",
+        "type": "ui_group",
+        "name": "Heart Rate",
+        "tab": "dashboard_tab",
+        "order": 1,
+        "width": "6"
+    },
+    {
+        "id": "test_tab",
+        "type": "ui_tab",
+        "name": "Demo Dashboard",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "test_group",
+        "type": "ui_group",
+        "name": "Demo HR",
+        "tab": "test_tab",
+        "order": 1,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "08e6811a39adf3ef",
+        "type": "ui_group",
+        "name": "Heart Rate Info",
+        "tab": "dashboard_tab",
+        "order": 1,
+        "width": "6"
+    },
+    {
+        "id": "fe051e1bb72e27a4",
+        "type": "ui_group",
+        "name": "Heart Rate Trend",
+        "tab": "dashboard_tab",
+        "order": 2,
+        "width": "6"
+    },
+    {
+        "id": "64121d2fcebc1c74",
+        "type": "ui_group",
+        "name": "Heart Rate Info",
+        "tab": "dashboard_tab",
+        "order": 1,
+        "width": "6"
+    },
+    {
+        "id": "79a91aa599ea9e80",
+        "type": "ui_group",
+        "name": "Heart Rate Trend",
+        "tab": "dashboard_tab",
+        "order": 2,
+        "width": "6"
+    },
+    {
+        "id": "98b07af331691a6e",
+        "type": "ui_group",
+        "name": "Heart Rate Info",
+        "tab": "dashboard_tab",
+        "order": 1,
+        "width": "6"
+    },
+    {
+        "id": "f29c58d1a05a4bf6",
+        "type": "ui_group",
+        "name": "Heart Rate Trend",
+        "tab": "dashboard_tab",
+        "order": 2,
+        "width": "6"
+    },
+    {
+        "id": "83fd51c2d7bef127",
+        "type": "ui_group",
+        "name": "Heart Rate Info",
+        "tab": "dashboard_tab",
+        "order": 1,
+        "width": "6"
+    },
+    {
+        "id": "5832448cf8f161d2",
+        "type": "ui_group",
+        "name": "Heart Rate Trend",
+        "tab": "dashboard_tab",
+        "order": 2,
+        "width": "6"
+    },
+    {
+        "id": "37a6f11b2d518f3e",
+        "type": "ui_group",
+        "name": "Heart Rate Info",
+        "tab": "dashboard_tab",
+        "order": 1,
+        "width": "6"
+    },
+    {
+        "id": "658d7fa735c06a06",
+        "type": "ui_group",
+        "name": "Heart Rate Trend",
+        "tab": "dashboard_tab",
+        "order": 2,
+        "width": "6"
+    },
+    {
+        "id": "3c421152f36f2f30",
+        "type": "ui_group",
+        "name": "Heart Rate",
+        "tab": "7fa8ec97310c192d",
+        "order": 1,
+        "width": "6"
+    },
+    {
+        "id": "0f7d7997ae1cbd1e",
+        "type": "ui_group",
+        "name": "Heart Rate",
+        "tab": "6a1221d890d16255",
+        "order": 1,
+        "width": "6"
+    },
+    {
+        "id": "08c07ec90a5ba350",
+        "type": "ui_group",
+        "name": "Heart Rate Info",
+        "tab": "dashboard_tab",
+        "order": 1,
+        "width": "6"
+    },
+    {
+        "id": "e697a863fe1bacfb",
+        "type": "ui_group",
+        "name": "Heart Rate Trend",
+        "tab": "dashboard_tab",
+        "order": 2,
+        "width": "6"
+    },
+    {
+        "id": "6a742ecb0cee2c7d",
+        "type": "ui_group",
+        "name": "Alarms",
+        "tab": "dashboard_tab",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false
+    },
+    {
+        "id": "tab_med",
+        "type": "ui_tab",
+        "name": "Medication Reminder",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "group_med",
+        "type": "ui_group",
+        "name": "Medication Times",
+        "tab": "tab_med",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false
+    },
+    {
+        "id": "444d0a8c872d15ef",
+        "type": "ui_group",
+        "name": "พฤติกรรมการเคลื่อนที่ และ ตั้งเวลากินยา",
+        "tab": "bbfed412282a59e9",
+        "order": 2,
+        "disp": true,
+        "width": 18,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "0767a5045a573d3b",
+        "type": "ui_tab",
+        "name": "Activity Summary",
+        "icon": "dashboard"
+    },
+    {
+        "id": "a8b7f868c3c8c811",
+        "type": "ui_tab",
+        "name": "Activity Summary",
+        "icon": "dashboard"
+    },
+    {
+        "id": "b8870a56b8bd9cb1",
+        "type": "ui_tab",
+        "name": "Dashboard",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "97df46f1b15264c4",
+        "type": "ui_tab",
+        "name": "Dashboard",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "66eefaee4f53f3e2",
+        "type": "ui_tab",
+        "name": "Dashboard",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "fdf31f8eff3372bd",
+        "type": "ui_tab",
+        "name": "Dashboard",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "06443913b84c3a1d",
+        "type": "ui_tab",
+        "name": "Dashboard",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "af689474f93b62a7",
+        "type": "ui_group",
+        "name": "Activity Monitor",
+        "tab": "0767a5045a573d3b",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "c4d78982a8243826",
+        "type": "ui_group",
+        "name": "Activity Monitor",
+        "tab": "a8b7f868c3c8c811",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "6fad266a2d4efc33",
+        "type": "ui_group",
+        "name": "ESP32 Activity",
+        "tab": "b8870a56b8bd9cb1",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "0425d36793ee045d",
+        "type": "ui_group",
+        "name": "ESP32 Activity",
+        "tab": "97df46f1b15264c4",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "17f9e052481d3623",
+        "type": "ui_group",
+        "name": "ESP32 Activity",
+        "tab": "66eefaee4f53f3e2",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "714809a780f9c4d7",
+        "type": "ui_group",
+        "name": "ESP32 Activity",
+        "tab": "fdf31f8eff3372bd",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "0cad155c281dfee8",
+        "type": "ui_group",
+        "name": "ESP32 Activity",
+        "tab": "06443913b84c3a1d",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "969992a142d2734f",
+        "type": "ui_tab",
+        "name": "Dashboard",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "33d7262066179ef2",
+        "type": "ui_tab",
+        "name": "Dashboard",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "839b108cc12ad058",
+        "type": "ui_tab",
+        "name": "ESP32 Dashboard",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "b9a2f6db1ba00787",
+        "type": "ui_group",
+        "name": "ESP32 Activity",
+        "tab": "969992a142d2734f",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "497a66b80d9ee004",
+        "type": "ui_group",
+        "name": "ESP32 Activity",
+        "tab": "33d7262066179ef2",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "bf2465d0806cb103",
+        "type": "ui_group",
+        "name": "ESP32 Activity",
+        "tab": "839b108cc12ad058",
+        "order": 1,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "995fb90a2595b963",
+        "type": "ui_tab",
+        "name": "Activity Dashboard",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "8029eef6e4e6e873",
+        "type": "ui_tab",
+        "name": "แดชบอร์ดกิจกรรม",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "a950f44b946191d3",
+        "type": "ui_tab",
+        "name": "แดชบอร์ดกิจกรรม",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "dbf6505dfe649589",
+        "type": "ui_tab",
+        "name": "แดชบอร์ดกิจกรรม",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "c18dcba3c389da8c",
+        "type": "ui_tab",
+        "name": "แดชบอร์ดกิจกรรม",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "706d6432d71813ca",
+        "type": "ui_tab",
+        "name": "แดชบอร์ดกิจกรรม",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "cf3a0b207bfa45ef",
+        "type": "ui_tab",
+        "name": "แดชบอร์ดกิจกรรม",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "c475b8ebf0b1faac",
+        "type": "ui_tab",
+        "name": "แดชบอร์ดกิจกรรม",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "de0748ade4694aed",
+        "type": "ui_group",
+        "name": "ESP32 Activity",
+        "tab": "995fb90a2595b963",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "d0801840655ac795",
+        "type": "ui_group",
+        "name": "กิจกรรม ESP32",
+        "tab": "8029eef6e4e6e873",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "ae3359998feec685",
+        "type": "ui_group",
+        "name": "กิจกรรม ESP32",
+        "tab": "a950f44b946191d3",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "3a4176d2d45077d0",
+        "type": "ui_group",
+        "name": "กิจกรรม ESP32",
+        "tab": "dbf6505dfe649589",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "bc5418e992f7ed8c",
+        "type": "ui_group",
+        "name": "กิจกรรม ESP32",
+        "tab": "c18dcba3c389da8c",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "1ce3950c7eb2cb05",
+        "type": "ui_group",
+        "name": "กิจกรรม ESP32",
+        "tab": "706d6432d71813ca",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "4cf4898837c90328",
+        "type": "ui_group",
+        "name": "กิจกรรม ESP32",
+        "tab": "cf3a0b207bfa45ef",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "e541b952d7373fef",
+        "type": "ui_group",
+        "name": "กิจกรรม ESP32",
+        "tab": "c475b8ebf0b1faac",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "3e949b0d7845f35d",
+        "type": "mqtt in",
+        "z": "f1e85de4034d3f9c",
+        "name": "ESP32 Data",
+        "topic": "esp32/heart_rate",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "mqtt_broker",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 150,
+        "y": 100,
+        "wires": [
+            [
+                "2090431dcdfd1ed1"
+            ]
+        ]
+    },
+    {
+        "id": "2090431dcdfd1ed1",
+        "type": "function",
+        "z": "f1e85de4034d3f9c",
+        "name": "Extract Heart Rate & Status",
+        "func": "// ถ้ามีค่า JSON จาก ESP32\nvar payload = msg.payload || {};\n\n// Heart Rate\nvar hr = parseInt(payload.heart_rate) || 0;\nmsg.payload = hr; // สำหรับ Gauge/Text\n\n// Finger Status\nmsg.finger_payload = payload.finger === 'yes' ? 'มีนิ้ว' : 'ไม่มีนิ้ว';\n\n// Alert\nmsg.alert_payload = payload.alert ? '⚠️ Alert!' : '';\n\n// Chart Payload\nmsg.chart_payload = {\n    x: payload.timestamp ? new Date(payload.timestamp) : new Date(),\n    y: hr\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 100,
+        "wires": [
+            [
+                "12708a5567536dd7",
+                "2921f2017c4f3bb5",
+                "a2c14885a91d6802",
+                "b46239279a45f34d",
+                "d2abfb8dd5b18d6c",
+                "save_all_data"
+            ]
+        ]
+    },
+    {
+        "id": "12708a5567536dd7",
+        "type": "ui_gauge",
+        "z": "f1e85de4034d3f9c",
+        "name": "Heart Rate Gauge",
+        "group": "446710f1cbf6b86f",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Heart Rate",
+        "label": "BPM",
+        "format": "{{value}}",
+        "min": 40,
+        "max": 160,
+        "colors": [
+            "#00ff00",
+            "#ffff00",
+            "#ff0000"
+        ],
+        "seg1": 60,
+        "seg2": 100,
+        "diff": false,
+        "className": "",
+        "x": 600,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "2921f2017c4f3bb5",
+        "type": "ui_text",
+        "z": "f1e85de4034d3f9c",
+        "group": "446710f1cbf6b86f",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "Heart Rate Text",
+        "label": "Current BPM",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 600,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "a2c14885a91d6802",
+        "type": "ui_text",
+        "z": "f1e85de4034d3f9c",
+        "group": "446710f1cbf6b86f",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "Finger Status",
+        "label": "Finger",
+        "format": "{{msg.finger_payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 600,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "b46239279a45f34d",
+        "type": "switch",
+        "z": "f1e85de4034d3f9c",
+        "name": "Alert Range",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "gt",
+                "v": "100",
+                "vt": "num"
+            },
+            {
+                "t": "lt",
+                "v": "60",
+                "vt": "num"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 610,
+        "y": 180,
+        "wires": [
+            [
+                "115f89e21a0cc25e",
+                "format_abnormal_data"
+            ],
+            [
+                "115f89e21a0cc25e",
+                "format_abnormal_data"
+            ]
+        ]
+    },
+    {
+        "id": "115f89e21a0cc25e",
+        "type": "ui_toast",
+        "z": "f1e85de4034d3f9c",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "#ff4444",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "",
+        "name": "Alert Toast",
+        "x": 800,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "d2abfb8dd5b18d6c",
+        "type": "ui_chart",
+        "z": "f1e85de4034d3f9c",
+        "name": "Realtime Heart Rate Chart",
+        "group": "446710f1cbf6b86f",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "label": "Heart Rate Trend",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "Waiting...",
+        "dot": true,
+        "ymin": "40",
+        "ymax": "160",
+        "removeOlder": "30",
+        "removeOlderPoints": "60",
+        "removeOlderUnit": "60",
+        "cutout": "",
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 880,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "save_abnormal_file",
+        "type": "file",
+        "z": "f1e85de4034d3f9c",
+        "name": "Save Abnormal Heart Rate",
+        "filename": "heart_rate_abnormal.csv",
+        "appendNewline": false,
+        "createDir": true,
+        "overwriteFile": "false",
+        "encoding": "utf8",
+        "x": 1120,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "save_all_data",
+        "type": "function",
+        "z": "f1e85de4034d3f9c",
+        "name": "Format All Data",
+        "func": "var bpm = msg.payload || 0;\nvar timestamp = new Date().toLocaleString(\"th-TH\", { hour12: false });\nmsg.payload = `${timestamp},${bpm}\\n`;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 640,
+        "y": 340,
+        "wires": [
+            [
+                "save_all_file"
+            ]
+        ]
+    },
+    {
+        "id": "save_all_file",
+        "type": "file",
+        "z": "f1e85de4034d3f9c",
+        "name": "Save All Heart Rate",
+        "filename": "heart_rate_all.csv",
+        "appendNewline": false,
+        "createDir": true,
+        "overwriteFile": "false",
+        "encoding": "utf8",
+        "x": 880,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "format_abnormal_data",
+        "type": "function",
+        "z": "f1e85de4034d3f9c",
+        "name": "Format Abnormal Data",
+        "func": "var bpm = msg.payload || 0;\nvar timestamp = new Date().toLocaleString(\"th-TH\", { hour12: false });\nvar status = (bpm > 100) ? 'HIGH' : 'LOW';\nmsg.payload = `${timestamp},${bpm},${status}\\n`;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 880,
+        "y": 380,
+        "wires": [
+            [
+                "save_abnormal_file"
+            ]
+        ]
+    },
+    {
+        "id": "btn_download_all",
+        "type": "ui_button",
+        "z": "f1e85de4034d3f9c",
+        "name": "Download All Data Button",
+        "group": "446710f1cbf6b86f",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "📥 ดาวน์โหลดข้อมูลทั้งหมด",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "#2196F3",
+        "className": "",
+        "icon": "cloud-download",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "",
+        "topicType": "str",
+        "x": 610,
+        "y": 460,
+        "wires": [
+            [
+                "open_download_all"
+            ]
+        ]
+    },
+    {
+        "id": "open_download_all",
+        "type": "function",
+        "z": "f1e85de4034d3f9c",
+        "name": "Open Download All Link",
+        "func": "msg.payload = \"เปิดลิงก์โหลดไฟล์ทั้งหมดเรียบร้อย!\";\nmsg.topic = \"Download All\";\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 860,
+        "y": 460,
+        "wires": [
+            [
+                "ui_toast_download_all"
+            ]
+        ]
+    },
+    {
+        "id": "btn_download_abnormal",
+        "type": "ui_button",
+        "z": "f1e85de4034d3f9c",
+        "name": "Download Abnormal Data Button",
+        "group": "446710f1cbf6b86f",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "📥 ดาวน์โหลดค่าผิดปกติ",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "#FF5722",
+        "className": "",
+        "icon": "alert-circle",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "",
+        "topicType": "str",
+        "x": 610,
+        "y": 500,
+        "wires": [
+            [
+                "open_download_abnormal"
+            ]
+        ]
+    },
+    {
+        "id": "open_download_abnormal",
+        "type": "function",
+        "z": "f1e85de4034d3f9c",
+        "name": "Open Download Abnormal Link",
+        "func": "msg.payload = \"เปิดลิงก์โหลดไฟล์ค่าผิดปกติเรียบร้อย!\";\nmsg.topic = \"Download Abnormal\";\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 860,
+        "y": 500,
+        "wires": [
+            [
+                "ui_toast_download_abnormal"
+            ]
+        ]
+    },
+    {
+        "id": "ui_toast_download_all",
+        "type": "ui_toast",
+        "z": "f1e85de4034d3f9c",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "#2196F3",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "",
+        "name": "Toast All Download",
+        "x": 1110,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "ui_toast_download_abnormal",
+        "type": "ui_toast",
+        "z": "f1e85de4034d3f9c",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "#FF5722",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "",
+        "name": "Toast Abnormal Download",
+        "x": 1110,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "http_download_all",
+        "type": "http in",
+        "z": "f1e85de4034d3f9c",
+        "name": "HTTP Download All Data",
+        "url": "/download/all",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 630,
+        "y": 560,
+        "wires": [
+            [
+                "read_all_file"
+            ]
+        ]
+    },
+    {
+        "id": "read_all_file",
+        "type": "file in",
+        "z": "f1e85de4034d3f9c",
+        "name": "Read All Data File",
+        "filename": "heart_rate_all.csv",
+        "filenameType": "str",
+        "format": "",
+        "chunk": false,
+        "sendError": true,
+        "encoding": "none",
+        "allProps": false,
+        "x": 870,
+        "y": 560,
+        "wires": [
+            [
+                "send_all_file"
+            ]
+        ]
+    },
+    {
+        "id": "send_all_file",
+        "type": "http response",
+        "z": "f1e85de4034d3f9c",
+        "name": "Send All File",
+        "statusCode": "",
+        "headers": {
+            "Content-Disposition": "attachment; filename=heart_rate_all.csv"
+        },
+        "x": 1110,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "http_download_abnormal",
+        "type": "http in",
+        "z": "f1e85de4034d3f9c",
+        "name": "HTTP Download Abnormal Data",
+        "url": "/download/abnormal",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 630,
+        "y": 600,
+        "wires": [
+            [
+                "read_abnormal_file"
+            ]
+        ]
+    },
+    {
+        "id": "read_abnormal_file",
+        "type": "file in",
+        "z": "f1e85de4034d3f9c",
+        "name": "Read Abnormal Data File",
+        "filename": "heart_rate_abnormal.csv",
+        "format": "",
+        "chunk": false,
+        "sendError": true,
+        "encoding": "none",
+        "x": 870,
+        "y": 600,
+        "wires": [
+            [
+                "send_abnormal_file"
+            ]
+        ]
+    },
+    {
+        "id": "send_abnormal_file",
+        "type": "http response",
+        "z": "f1e85de4034d3f9c",
+        "name": "Send Abnormal File",
+        "statusCode": "",
+        "headers": {
+            "Content-Disposition": "attachment; filename=heart_rate_abnormal.csv"
+        },
+        "x": 1110,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "inject_reset",
+        "type": "inject",
+        "z": "f1e85de4034d3f9c",
+        "name": "Reset CSV Every 30min",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "1800",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "reset",
+        "payload": "",
+        "payloadType": "str",
+        "x": 270,
+        "y": 700,
+        "wires": [
+            [
+                "reset_all_file",
+                "reset_abnormal_file"
+            ]
+        ]
+    },
+    {
+        "id": "reset_all_file",
+        "type": "file",
+        "z": "f1e85de4034d3f9c",
+        "name": "Reset All Heart Rate",
+        "filename": "heart_rate_all.csv",
+        "appendNewline": false,
+        "createDir": true,
+        "overwriteFile": "true",
+        "encoding": "utf8",
+        "x": 530,
+        "y": 680,
+        "wires": [
+            [
+                "save_all_file"
+            ]
+        ]
+    },
+    {
+        "id": "reset_abnormal_file",
+        "type": "file",
+        "z": "f1e85de4034d3f9c",
+        "name": "Reset Abnormal Heart Rate",
+        "filename": "heart_rate_abnormal.csv",
+        "appendNewline": false,
+        "createDir": true,
+        "overwriteFile": "true",
+        "encoding": "utf8",
+        "x": 530,
+        "y": 720,
+        "wires": [
+            [
+                "save_abnormal_file"
+            ]
+        ]
+    },
+    {
+        "id": "ab051c6850e6facb",
+        "type": "ui_template",
+        "z": "f1e85de4034d3f9c",
+        "group": "444d0a8c872d15ef",
+        "name": "ยาเช้า",
+        "order": 3,
+        "width": 6,
+        "height": 4,
+        "format": "<div style=\"padding:20px; background-color: {{flow.med1_state=='ON'?'#ffe0e0':'#f0f0f0'}}; border-radius:15px; margin-bottom:12px; font-size:1.3em;\">\n  <h3 style=\"margin:0 0 10px 0;\">💊 ยาเช้า</h3>\n  <label style=\"display:inline-block; min-width:120px; font-weight:bold;\">เวลา:</label>\n  <input type=\"time\" id=\"med1_time\" value=\"{{flow.med1_time || '08:00'}}\" style=\"font-size:1.2em; padding:4px;\">\n  <label style=\"margin-left:20px; font-weight:bold;\">เปิด/ปิด:</label>\n  <input type=\"checkbox\" id=\"med1_switch\" {{flow.med1_state=='ON'?'checked':''}} style=\"transform:scale(1.5);\">\n</div>\n<script>\n(function(scope){\n  const t = document.getElementById('med1_time');\n  const s = document.getElementById('med1_switch');\n  t.addEventListener('change', ()=>scope.send({topic:'med1_time', payload:t.value}));\n  s.addEventListener('change', ()=>scope.send({topic:'med1_switch', payload:s.checked?'ON':'OFF'}));\n})(scope)\n</script>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 410,
+        "y": 840,
+        "wires": [
+            [
+                "48e1bde53e42024c"
+            ]
+        ]
+    },
+    {
+        "id": "48e1bde53e42024c",
+        "type": "function",
+        "z": "f1e85de4034d3f9c",
+        "name": "บันทึกยาเช้า",
+        "func": "if(!msg.payload) return null;\nif(msg.topic==='med1_time') flow.set('med1_time', msg.payload);\nif(msg.topic==='med1_switch') flow.set('med1_state', msg.payload);\nreturn null;",
+        "outputs": 1,
+        "x": 630,
+        "y": 840,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4bf6eb01314e7439",
+        "type": "ui_template",
+        "z": "f1e85de4034d3f9c",
+        "group": "444d0a8c872d15ef",
+        "name": "ยาเที่ยง",
+        "order": 4,
+        "width": 6,
+        "height": 4,
+        "format": "<div style=\"padding:20px; background-color: {{flow.med2_state=='ON'?'#ffe0e0':'#f0f0f0'}}; border-radius:15px; margin-bottom:12px; font-size:1.3em;\">\n  <h3 style=\"margin:0 0 10px 0;\">💊 ยาเที่ยง</h3>\n  <label style=\"display:inline-block; min-width:120px; font-weight:bold;\">เวลา:</label>\n  <input type=\"time\" id=\"med2_time\" value=\"{{flow.med2_time || '12:00'}}\" style=\"font-size:1.2em; padding:4px;\">\n  <label style=\"margin-left:20px; font-weight:bold;\">เปิด/ปิด:</label>\n  <input type=\"checkbox\" id=\"med2_switch\" {{flow.med2_state=='ON'?'checked':''}} style=\"transform:scale(1.5);\">\n</div>\n<script>\n(function(scope){\n  const t = document.getElementById('med2_time');\n  const s = document.getElementById('med2_switch');\n  t.addEventListener('change', ()=>scope.send({topic:'med2_time', payload:t.value}));\n  s.addEventListener('change', ()=>scope.send({topic:'med2_switch', payload:s.checked?'ON':'OFF'}));\n})(scope)\n</script>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 410,
+        "y": 900,
+        "wires": [
+            [
+                "3e14f0cc6eb29439"
+            ]
+        ]
+    },
+    {
+        "id": "3e14f0cc6eb29439",
+        "type": "function",
+        "z": "f1e85de4034d3f9c",
+        "name": "บันทึกยาเที่ยง",
+        "func": "if(!msg.payload) return null;\nif(msg.topic==='med2_time') flow.set('med2_time', msg.payload);\nif(msg.topic==='med2_switch') flow.set('med2_state', msg.payload);\nreturn null;",
+        "outputs": 1,
+        "x": 630,
+        "y": 900,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8b8b4707def78bc3",
+        "type": "ui_template",
+        "z": "f1e85de4034d3f9c",
+        "group": "444d0a8c872d15ef",
+        "name": "ยาเย็น",
+        "order": 5,
+        "width": 6,
+        "height": 4,
+        "format": "<div style=\"padding:20px; background-color: {{flow.med3_state=='ON'?'#ffe0e0':'#f0f0f0'}}; border-radius:15px; margin-bottom:12px; font-size:1.3em;\">\n  <h3 style=\"margin:0 0 10px 0;\">💊 ยาเย็น</h3>\n  <label style=\"display:inline-block; min-width:120px; font-weight:bold;\">เวลา:</label>\n  <input type=\"time\" id=\"med3_time\" value=\"{{flow.med3_time || '20:00'}}\" style=\"font-size:1.2em; padding:4px;\">\n  <label style=\"margin-left:20px; font-weight:bold;\">เปิด/ปิด:</label>\n  <input type=\"checkbox\" id=\"med3_switch\" {{flow.med3_state=='ON'?'checked':''}} style=\"transform:scale(1.5);\">\n</div>\n<script>\n(function(scope){\n  const t = document.getElementById('med3_time');\n  const s = document.getElementById('med3_switch');\n  t.addEventListener('change', ()=>scope.send({topic:'med3_time', payload:t.value}));\n  s.addEventListener('change', ()=>scope.send({topic:'med3_switch', payload:s.checked?'ON':'OFF'}));\n})(scope)\n</script>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 410,
+        "y": 960,
+        "wires": [
+            [
+                "2aa1c1d121dddbd1"
+            ]
+        ]
+    },
+    {
+        "id": "2aa1c1d121dddbd1",
+        "type": "function",
+        "z": "f1e85de4034d3f9c",
+        "name": "บันทึกยาเย็น",
+        "func": "if(!msg.payload) return null;\nif(msg.topic==='med3_time') flow.set('med3_time', msg.payload);\nif(msg.topic==='med3_switch') flow.set('med3_state', msg.payload);\nreturn null;",
+        "outputs": 1,
+        "x": 630,
+        "y": 960,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4a8a4202be4408d9",
+        "type": "inject",
+        "z": "f1e85de4034d3f9c",
+        "name": "เช็คทุกนาที",
+        "props": [
+            {
+                "p": "payload",
+                "v": "check",
+                "vt": "str"
+            }
+        ],
+        "repeat": "60",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "x": 410,
+        "y": 1020,
+        "wires": [
+            [
+                "21c5af30465ab3cf"
+            ]
+        ]
+    },
+    {
+        "id": "21c5af30465ab3cf",
+        "type": "function",
+        "z": "f1e85de4034d3f9c",
+        "name": "เช็คเวลา + ส่ง MQTT",
+        "func": "// เวลา HH:MM\nvar now = new Date();\nvar hhmm = now.getHours().toString().padStart(2,'0') + ':' + now.getMinutes().toString().padStart(2,'0');\nvar msgs = [];\nif(flow.get('med1_state')==='ON' && flow.get('med1_time')===hhmm){msgs.push({payload:'ON'});}\nif(flow.get('med2_state')==='ON' && flow.get('med2_time')===hhmm){msgs.push({payload:'ON'});}\nif(flow.get('med3_state')==='ON' && flow.get('med3_time')===hhmm){msgs.push({payload:'ON'});}\nreturn msgs.length>0?msgs:null;",
+        "outputs": 1,
+        "x": 630,
+        "y": 1080,
+        "wires": [
+            [
+                "ddf607701485043c"
+            ]
+        ]
+    },
+    {
+        "id": "ddf607701485043c",
+        "type": "mqtt out",
+        "z": "f1e85de4034d3f9c",
+        "name": "ส่ง ESP32",
+        "topic": "esp32/alarm",
+        "qos": "0",
+        "retain": false,
+        "broker": "mqtt_broker",
+        "x": 830,
+        "y": 1080,
+        "wires": []
+    },
+    {
+        "id": "f9edf5dc4b6f0f5c",
+        "type": "mqtt in",
+        "z": "f1e85de4034d3f9c",
+        "name": "",
+        "topic": "esp32/help",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "2e51e39ff5d6c740",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 380,
+        "y": 1240,
+        "wires": [
+            [
+                "f34531afbfbc16f3"
+            ]
+        ]
+    },
+    {
+        "id": "f34531afbfbc16f3",
+        "type": "json",
+        "z": "f1e85de4034d3f9c",
+        "name": "",
+        "property": "payload",
+        "action": "obj",
+        "pretty": true,
+        "x": 550,
+        "y": 1260,
+        "wires": [
+            [
+                "6611b022e7cb7aa4",
+                "ceac16c375b82a38"
+            ]
+        ]
+    },
+    {
+        "id": "6611b022e7cb7aa4",
+        "type": "function",
+        "z": "f1e85de4034d3f9c",
+        "name": "function 1",
+        "func": "msg.to = 'inspidis071@gmail.com';\nmsg.topic = '📢 แจ้งเตือนขอความช่วยเหลือ';\nmsg.payload = \"📢 \" + msg.payload.message + \"\\nเวลา: \" + msg.payload.time;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 720,
+        "y": 1280,
+        "wires": [
+            [
+                "9f590c1beda69fe3"
+            ]
+        ]
+    },
+    {
+        "id": "9f590c1beda69fe3",
+        "type": "e-mail",
+        "z": "f1e85de4034d3f9c",
+        "server": "smtp.gmail.com",
+        "port": "465",
+        "authtype": "BASIC",
+        "saslformat": true,
+        "token": "oauth2Response.access_token",
+        "secure": true,
+        "tls": true,
+        "name": "inspidis071@gmail.com",
+        "dname": "send",
+        "x": 910,
+        "y": 1260,
+        "wires": []
+    },
+    {
+        "id": "ceac16c375b82a38",
+        "type": "debug",
+        "z": "f1e85de4034d3f9c",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 700,
+        "y": 1400,
+        "wires": []
+    },
+    {
+        "id": "86339b44b988d2ee",
+        "type": "mqtt in",
+        "z": "f1e85de4034d3f9c",
+        "name": "ESP32 MPU6050",
+        "topic": "esp32/mpu6050",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "mqtt_broker",
+        "inputs": 0,
+        "x": 620,
+        "y": 1760,
+        "wires": [
+            [
+                "47b1ba2b0ce85930"
+            ]
+        ]
+    },
+    {
+        "id": "47b1ba2b0ce85930",
+        "type": "function",
+        "z": "f1e85de4034d3f9c",
+        "name": "Prepare Chart & Email",
+        "func": "// เตรียม msg สำหรับ ui_chart และส่ง Email หาก abnormal = 1\n\n// ข้อมูลกราฟ 3 series\nlet chartMsg = [\n    { payload: msg.payload.x, series: 'X' },\n    { payload: msg.payload.y, series: 'Y' },\n    { payload: msg.payload.z, series: 'Z' }\n];\n\n// msg สำหรับแสดงข้อความ Abnormal\nlet msgAbnormal = { payload: msg.payload.abnormal };\n\n// msg สำหรับส่ง Email ถ้า abnormal = 1\nlet msgEmail = null;\nif(msg.payload.abnormal === 1){\n    msgEmail = {\n        to: \"lolme12.p@gmail.com\",\n        topic: \"Abnormal Inactivity Alert\",\n        payload: `ผู้ใช้นั่ง/นิ่งเกิน 60 นาทีแล้ว!\nเวลา: ${new Date().toLocaleString()}\nX: ${msg.payload.x}\nY: ${msg.payload.y}\nZ: ${msg.payload.z}`\n    };\n}\n\n// return array สำหรับ split ออกเป็น outputs\nreturn [chartMsg, msgAbnormal, msgEmail];",
+        "outputs": 3,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 860,
+        "y": 1760,
+        "wires": [
+            [
+                "3852385e73f91b79"
+            ],
+            [
+                "ba2ea46d19f86075"
+            ],
+            [
+                "fe3d48de9ed50879"
+            ]
+        ]
+    },
+    {
+        "id": "3852385e73f91b79",
+        "type": "ui_chart",
+        "z": "f1e85de4034d3f9c",
+        "name": "MPU6050 XYZ Chart",
+        "group": "444d0a8c872d15ef",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "label": "Movement",
+        "chartType": "line",
+        "legend": "true",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "No data",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 30,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#ff0000",
+            "#00ff00",
+            "#0000ff",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1080,
+        "y": 1740,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ba2ea46d19f86075",
+        "type": "ui_text",
+        "z": "f1e85de4034d3f9c",
+        "group": "444d0a8c872d15ef",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "Abnormal Status",
+        "label": "Abnormal",
+        "format": "{{msg.payload == 1 ? 'Abnormal inactivity!' : 'Normal'}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 1080,
+        "y": 1800,
+        "wires": []
+    },
+    {
+        "id": "fe3d48de9ed50879",
+        "type": "e-mail",
+        "z": "f1e85de4034d3f9c",
+        "server": "smtp.gmail.com",
+        "port": "465",
+        "authtype": "BASIC",
+        "saslformat": true,
+        "token": "oauth2Response.access_token",
+        "secure": true,
+        "tls": true,
+        "name": "inspidis071@gmail.com",
+        "dname": "send",
+        "x": 1070,
+        "y": 1860,
+        "wires": []
+    },
+    {
+        "id": "f6e49ca4a1a35740",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-node-sqlite": "1.1.1",
+            "node-red-node-email": "3.1.0"
+        }
+    }
+]
